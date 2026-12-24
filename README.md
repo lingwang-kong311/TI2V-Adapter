@@ -1,0 +1,1 @@
+The [TI2V-Adapter release archive](https://huggingface.co/aa1235413fa/TI2V-Adapter/resolve/main/TI2V_Adapter_TMM.zip?download=true) includes the source code, experiment configurations, and pretrained weights.
